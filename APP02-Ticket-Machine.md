@@ -67,6 +67,6 @@ Whenever you have a piece of data that only has a limited range of values, an en
 This concept is introduced in Chapter 6 of BlueJ
 
 ## Testing
-*To be completed by the student*
+[Testing Evidence](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter02/ticketmachine%20testing.txt)
 ## Evaluation
 *To be completed by the student*
