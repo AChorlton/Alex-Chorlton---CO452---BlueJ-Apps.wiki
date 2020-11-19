@@ -6,5 +6,5 @@ I decided to choose the BSc Computing course as I have a keen interest surroundi
 1. [App01: LabClass](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/wiki/APP01-LabClass)   
 2. [App02: Ticket Machine](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/wiki/APP02-Ticket-Machine)   
 3. [App03: Student Grades](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/wiki/APP03-Student-Grades)   
-4. [App04: Stock Management]()
+4. [App04: Stock Management](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/wiki/APP04-Products)
 ## Course Work Assessment Part B
