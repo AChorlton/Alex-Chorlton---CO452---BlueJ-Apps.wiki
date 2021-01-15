@@ -21,6 +21,7 @@ The first feature that is required by the user is to be offered a menu of choice
 1. **Add** a new Product to the stock list
 2. **Print** all the products in stock
 3. **Quit** the application
+
 [Testing](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing2.txt)
 ### Features Stage 3 - Additional Features
 Once the basic menu is working then extend the menu to offer the following additional features.  You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
