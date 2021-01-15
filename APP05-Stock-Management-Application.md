@@ -55,34 +55,32 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Product Added | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | No error message | Added more stock to the ID item e.g. Samsung s10 |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Message 'Your Input is Black' | |
+| 08 | Remove Product | id = 113| Product removed | Product removed | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Removed product with closest ID number | |
+| 10 | Print All Products | Print Chosen | 4 products listed | printed all of the products | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | added quantitiy of 8 to stick | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | sold quantity of 6 | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | sold non existant stock | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | sold stock regardless | |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | showed products with name of samsung | must be in all lower case |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | show stock bellow 2 | |
 
 *Rename should have been added, and rename with a blank name*
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 17](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing4.txt) 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+* [Feature 1](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing1.PNG)
+* [Feature 2](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing2.txt)
+* [Feature 3](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing3.txt)
+* [Feature 4](https://github.com/AChorlton/Alex-Chorlton---CO452---BlueJ-Apps/blob/master/chapter05/testing4.txt)
